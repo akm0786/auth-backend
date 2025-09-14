@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Sensitive files
+.env
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
